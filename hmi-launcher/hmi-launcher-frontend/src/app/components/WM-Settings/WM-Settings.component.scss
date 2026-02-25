@@ -1,0 +1,16 @@
+.wrap { padding: 16px; display: grid; gap: 10px; }
+.title { font-size: 18px; font-weight: 600; margin-bottom: 4px; }
+.label { font-size: 13px; opacity: 0.85; }
+.input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid rgba(255,255,255,0.18);
+  background: rgba(0,0,0,0.15);
+  color: inherit;
+}
+.buttons { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 6px; }
+.status { font-size: 12px; opacity: 0.9; margin-top: 4px; }
+.hint { font-size: 12px; opacity: 0.75; line-height: 1.35; margin-top: 10px; }

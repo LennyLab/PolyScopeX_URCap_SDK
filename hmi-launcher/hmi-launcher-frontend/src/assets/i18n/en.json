@@ -1,0 +1,15 @@
+{
+        "application": {
+          "nodes": {
+            "wm-hmi-launcher-wm-settings": {
+              "title": "Wm Settings",
+              "supportiveText": "Wm Settings - Supportive Text"
+              }
+        }
+    },
+        "sidebar-items": {
+          "wm-hmi-launcher-wm": {
+            "title": "Wm"
+            }
+    }
+}

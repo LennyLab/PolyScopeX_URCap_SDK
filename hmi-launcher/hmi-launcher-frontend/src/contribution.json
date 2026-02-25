@@ -1,0 +1,24 @@
+{
+  "applicationNodes": [
+    {
+      "name": "wm-hmi-settings",
+      "translationPath": "assets/i18n/",
+      "behaviorURI": "main.js",
+      "presenterURI": "main.js",
+      "componentTagName": "willemin-macodel-hmi-settings"
+    }
+  ],
+  "programNodes": [],
+  "smartSkills": [],
+  "sidebarItems": [
+    {
+      "name": "wm-open-hmi",
+      "iconURI": "assets/icons/hmi-launcher.svg",
+      "presenterURI": "main.js",
+      "componentTagName": "willemin-macodel-open-hmi",
+      "behaviorURI": "main.js",
+      "translationPath": "assets/i18n/"
+    }
+  ],
+  "operatorScreens": []
+}

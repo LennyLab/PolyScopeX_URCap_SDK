@@ -1,0 +1,11 @@
+metadata:
+  vendorID: "wm"
+  urcapID: "hmi-launcher"
+  vendorName: "Willemin-Macodel SA"
+  urcapName: "hmi-launcher"
+  version: 1.0.0
+artifacts:
+  webArchives:
+  - id: "hmi-launcher-frontend"
+    folder: "hmi-launcher-frontend"
+  

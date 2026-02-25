@@ -1,0 +1,15 @@
+<div class="wrap">
+  <div class="title">Open HMI</div>
+  <div class="url">{{ url }}</div>
+
+  <div class="hint">
+    This screen redirects automatically. If it doesn't, use the button below.
+  </div>
+
+  <div class="buttons">
+    <button ur-button (click)="redirect()">Open now</button>
+    <button ur-button (click)="reloadUrl()">Reload URL</button>
+  </div>
+
+  <div class="status">{{ status }}</div>
+</div>

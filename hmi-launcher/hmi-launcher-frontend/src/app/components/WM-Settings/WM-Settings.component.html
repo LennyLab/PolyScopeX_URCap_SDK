@@ -1,0 +1,17 @@
+<div class="wrap">
+  <div class="title">HMI Settings</div>
+
+  <label class="label">HMI URL</label>
+  <input class="input" [(ngModel)]="url" placeholder="http://192.168.1.10:1010" />
+
+  <div class="buttons">
+    <button ur-button (click)="save()">Save</button>
+    <button ur-button (click)="resetDefault()">Reset default</button>
+  </div>
+
+  <div class="status" *ngIf="status">{{ status }}</div>
+
+  <div class="hint">
+    Sidebar "Open HMI" uses this value.
+  </div>
+</div>

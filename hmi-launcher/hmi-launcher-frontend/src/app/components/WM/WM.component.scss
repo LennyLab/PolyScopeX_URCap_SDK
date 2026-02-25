@@ -1,0 +1,7 @@
+@import '../../../styles.scss';
+.wrap { padding: 16px; display: grid; gap: 10px; }
+.title { font-size: 18px; font-weight: 600; }
+.url { font-size: 13px; opacity: 0.9; word-break: break-all; }
+.hint { font-size: 12px; opacity: 0.75; line-height: 1.35; margin-top: 6px; }
+.buttons { display: grid; gap: 10px; margin-top: 10px; }
+.status { font-size: 12px; opacity: 0.85; margin-top: 6px; }
